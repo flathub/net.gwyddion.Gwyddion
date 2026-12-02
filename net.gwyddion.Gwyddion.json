@@ -59,8 +59,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://sourceforge.net/projects/gwyddion/files/gwyddion/2.71/gwyddion-2.71.tar.gz",
-                    "sha256": "6b7c62fa728278dbb37e1542e3cb40a8e39973358937e3c4c1a68973abc5d889",
+                    "url": "https://sourceforge.net/projects/gwyddion/files/gwyddion/2.72/gwyddion-2.72.tar.gz",
+                    "sha256": "c330659e449f79355e7e8c6d10e78f9202d4da488e8f6656021cac26fe74eb78",
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://sourceforge.net/projects/gwyddion/rss",
